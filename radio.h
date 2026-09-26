@@ -3,10 +3,11 @@
 
 #include <Arduino.h>
 #include <SPI.h>
-#include <RF24.h>
+#include <RadioLib.h>
 #include "packet.h"
 
 void radioInit();
 void sendPacket();
+void serializePacket();
 
 #endif
