@@ -4,6 +4,16 @@
 
 A VLSI project exploring a hardware implementation of vehicle-to-vehicle (V2V) communication. The project demonstrates RTL simulation, synthesis, FPGA implementation and timing analysis.
 
+## Hardware and tools
+
+| Item | Specification |
+| --- | --- |
+| FPGA board | ZedBoard |
+| FPGA device | Zynq-7000, `xc7z020clg484-1` |
+| Design tool | Vivado 2025.2 |
+| Configured clock | 20 MHz |
+| Clock period | 50 ns |
+
 ## FPGA results
 
 | Metric | Reported result |
@@ -17,6 +27,19 @@ A VLSI project exploring a hardware implementation of vehicle-to-vehicle (V2V) c
 | Bitstream generation | Complete |
 | End-to-end demonstration | Completed |
 
+## Timing analysis
+
+The report records the following final timing results at 20 MHz.
+
+| Metric | Reported result |
+| --- | --- |
+| Worst negative slack (WNS) | +2.161 ns |
+| Total negative slack (TNS) | 0 ns |
+| Worst hold slack (WHS) | +0.014 ns |
+| Setup, hold and pulse-width violations | None reported |
+
+The report states that the specified timing constraints were met and that the bitstream and hardware platform were generated successfully.
+
 ## Implementation workflow
 
 1. Open the project in Vivado.
@@ -27,7 +50,7 @@ A VLSI project exploring a hardware implementation of vehicle-to-vehicle (V2V) c
 
 ## Results notes
 
-The figures above are reported project results. The supplied Vivado timing screenshot shows that all specified timing constraints were met. Resource counts are approximate.
+The figures above are reported project results. The supplied Vivado timing screenshot shows that all specified timing constraints were met. Resource counts are approximate and apply to the reported RTL block. The report identifies complete integrated FPGA resource usage and throughput measurement as future work.
 
 ## Documentation
 
